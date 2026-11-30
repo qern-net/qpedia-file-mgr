@@ -20,4 +20,4 @@ sqlx = { version = "0.8", default-features = false, features = ["postgres", "run
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 tempfile = "3"
 tower = { version = "0.5", features = ["util"] }
-zip = { version = "2", default-features = false }
+zip = { version = "9", default-features = false }
