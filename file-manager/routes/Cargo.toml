@@ -1,15 +1,15 @@
 [package]
 name = "qpedia-file-routes"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "Apache-2.0"
 
 [workspace]
 
 [dependencies]
-qpedia-api = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.0" }
-qpedia-core = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.0" }
-qpedia-store = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.0" }
+qpedia-api = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.1" }
+qpedia-core = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.1" }
+qpedia-store = { git = "https://github.com/qern-net/qpedia", tag = "v1.4.1" }
 qpedia-file-archive = { path = "../archive" }
 axum = "0.7"
 serde = { version = "1", features = ["derive"] }

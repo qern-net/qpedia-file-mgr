@@ -3410,8 +3410,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-api"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3458,8 +3458,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-connectors"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3478,8 +3478,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-core"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "chrono",
@@ -3492,8 +3492,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-embed"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3506,8 +3506,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-extract"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3537,7 +3537,7 @@ dependencies = [
 
 [[package]]
 name = "qpedia-file-routes"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "axum",
  "qpedia-api",
@@ -3555,8 +3555,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-ingest"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3588,8 +3588,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-lint"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "chrono",
@@ -3608,8 +3608,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-llm"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -3629,8 +3629,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-pg-store"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
@@ -3655,8 +3655,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-retriever"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-stream",
@@ -3676,8 +3676,8 @@ dependencies = [
 
 [[package]]
 name = "qpedia-store"
-version = "1.4.0"
-source = "git+https://github.com/qern-net/qpedia?tag=v1.4.0#e8bdd86c02cf5f01594f5b2fac9321cb87f6617e"
+version = "1.4.1"
+source = "git+https://github.com/qern-net/qpedia?tag=v1.4.1#93b8072b82e99519f7eecbc7ffaeaa7c27c72e39"
 dependencies = [
  "anyhow",
  "async-trait",
